@@ -1,0 +1,8 @@
+{
+  "name": "forge",
+  "description": "A unified development workflow plugin consolidating requirements generation, phase-based execution, and specialized subagents.",
+  "version": "0.1.0",
+  "author": {
+    "name": "cfchase"
+  }
+}
